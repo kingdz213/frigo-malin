@@ -1,0 +1,57 @@
+{
+  "title": "Sablés au beurre, prêts en 35 min",
+  "seoTitle": "Que faire avec beurre et farine ? Sablés prêts en 35 min",
+  "metaDescription": "Un reste de plaquette de beurre et un fond de paquet de farine ? Ces sablés fondants se préparent en 20 minutes et cuisent en 12 minutes.",
+  "mainIngredients": ["beurre", "farine"],
+  "intro": "Quand il reste un bout de plaquette de beurre et un fond de paquet de farine, ces sablés sont la solution la plus rapide. Il te faut à peine quelques ingrédients de base et un four, et tu as de quoi accompagner le café du goûter.",
+  "prepMinutes": 20,
+  "cookMinutes": 12,
+  "servings": 6,
+  "difficulty": "facile",
+  "ingredients": [
+    { "quantity": "150 g", "name": "beurre mou" },
+    { "quantity": "250 g", "name": "farine" },
+    { "quantity": "90 g", "name": "sucre (en poudre ou cassonade)" },
+    { "quantity": "1", "name": "jaune d'œuf" },
+    { "quantity": "1 pincée", "name": "sel" },
+    { "quantity": "1 c. à café", "name": "sucre vanillé ou extrait de vanille" },
+    { "quantity": "1 c. à soupe", "name": "lait, si la pâte est trop sèche" }
+  ],
+  "steps": [
+    "Sors le beurre du frigo 30 minutes avant, ou coupe-le en dés et travaille-le à la fourchette jusqu'à ce qu'il soit crémeux.",
+    "Dans un saladier, mélange le beurre, le sucre, le sucre vanillé et le sel jusqu'à obtenir une crème homogène.",
+    "Ajoute le jaune d'œuf, puis la farine en une fois. Sable du bout des doigts jusqu'à ce que la pâte se tienne. Ajoute le lait seulement si elle reste friable.",
+    "Forme une boule, aplatis-la en disque et laisse-la reposer 10 minutes au frigo, filmée.",
+    "Préchauffe le four à 180 °C. Étale la pâte sur 6 mm d'épaisseur entre deux feuilles de papier cuisson et découpe des ronds de 5 cm avec un verre.",
+    "Dépose les sablés sur une plaque recouverte de papier cuisson et enfourne 12 minutes : les bords doivent être à peine dorés, le centre reste clair.",
+    "Laisse-les refroidir 5 minutes sur la plaque avant de les décoller : ils durcissent en refroidissant."
+  ],
+  "tips": [
+    "Pèse la farine plutôt que de la mesurer à la tasse : un excès de farine rend les sablés secs.",
+    "Récupère les chutes de pâte, rassemble-les en boule et redécoupe-les : rien ne se perd.",
+    "Si ton beurre est salé, supprime la pincée de sel de la recette.",
+    "La pâte crue se garde 3 jours au frigo, filmée, ou 2 mois au congélateur en rouleau."
+  ],
+  "variants": [
+    "Pas de jaune d'œuf : remplace-le par 1 cuillère à soupe de lait et ajoute 10 g de beurre.",
+    "Pas de sucre vanillé : une pincée de cannelle ou un zeste de citron fait l'affaire.",
+    "Version aux pépites : incorpore 50 g de chocolat haché ou quelques amandes concassées à la pâte."
+  ],
+  "faq": [
+    {
+      "question": "Combien de temps se conservent les sablés ?",
+      "answer": "Dans une boîte hermétique, à température ambiante, ils se gardent environ 5 jours. Ils restent plus croustillants si tu les stockes une fois bien refroidis."
+    },
+    {
+      "question": "Pourquoi mes sablés s'étalent-ils à la cuisson ?",
+      "answer": "Le beurre était trop mou ou la pâte n'a pas assez reposé au frigo. Remets la plaque 10 minutes au frais avant d'enfourner."
+    },
+    {
+      "question": "Peut-on utiliser de la margarine ?",
+      "answer": "Oui, en version en plaquette, mais le goût sera moins riche. Évite les margarines tartinables, trop riches en eau."
+    }
+  ],
+  "tools": ["saladier", "plaque de cuisson", "papier cuisson"],
+  "slug": "sables-au-beurre-prets-en-35-min",
+  "datePublished": "2026-11-29"
+}
