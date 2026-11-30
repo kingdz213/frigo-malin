@@ -1,0 +1,58 @@
+{
+  "title": "Petits pois et carottes à la française, prêts en 30 min",
+  "seoTitle": "Que faire avec petits pois et carottes ? Recette en 30 min",
+  "metaDescription": "Il reste des petits pois et des carottes ? Fais-les mijoter doucement avec oignon et beurre : un plat fondant, simple et prêt en 30 minutes.",
+  "mainIngredients": ["petit pois", "carotte"],
+  "intro": "Il reste une poignée de petits pois et quelques carottes qui s'ennuient au fond du bac ? Mijotés avec un oignon et un peu de beurre, ils deviennent un accompagnement fondant, ou un vrai plat du soir avec un œuf poché ou du riz.",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 3,
+  "difficulty": "facile",
+  "ingredients": [
+    { "quantity": "250 g", "name": "petits pois (frais, surgelés ou en boîte égouttés)" },
+    { "quantity": "3", "name": "carottes moyennes (environ 300 g)" },
+    { "quantity": "1", "name": "petit oignon" },
+    { "quantity": "20 g", "name": "beurre" },
+    { "quantity": "1 c. à café", "name": "sucre" },
+    { "quantity": "15 cl", "name": "bouillon de légumes (ou eau)" },
+    { "quantity": "1 c. à soupe", "name": "farine (facultatif, pour lier)" },
+    { "quantity": "1 pincée", "name": "sel, poivre et persil haché" }
+  ],
+  "steps": [
+    "Épluche les carottes et coupe-les en rondelles de 5 mm. Émince finement l'oignon.",
+    "Fais fondre le beurre dans une sauteuse à feu moyen et fais suer l'oignon 3 minutes sans le colorer.",
+    "Ajoute les carottes, le sucre, une pincée de sel et mélange 2 minutes pour bien les enrober.",
+    "Verse le bouillon, couvre et laisse mijoter 10 minutes à feu doux, jusqu'à ce que les carottes soient presque tendres.",
+    "Ajoute les petits pois et poursuis 5 à 8 minutes à couvert : frais ou surgelés, ils doivent être tendres mais encore verts.",
+    "Si tu veux une sauce plus liée, saupoudre la farine, mélange et laisse épaissir 1 minute. Poivre, parsème de persil et sers aussitôt."
+  ],
+  "tips": [
+    "Si tes petits pois sont déjà cuits (reste de la veille ou boîte), ajoute-les seulement 2 minutes avant la fin pour qu'ils ne s'écrasent pas.",
+    "Garde le jus de la boîte ou l'eau de cuisson des légumes : il remplace très bien le bouillon.",
+    "Des carottes ridées conviennent très bien : la cuisson douce les rattrape, il suffit de retirer les extrémités sèches.",
+    "Ce plat se garde 2 jours au frigo dans une boîte fermée et se réchauffe à la poêle avec un filet d'eau."
+  ],
+  "variants": [
+    "Version complète : ajoute des lardons ou des dés de jambon cuits avec l'oignon.",
+    "Version plus fraîche : remplace le persil par de la menthe et ajoute un filet de jus de citron à la fin.",
+    "Pas de beurre : utilise 1 c. à soupe d'huile d'olive.",
+    "Pas d'oignon : une échalote ou le blanc d'un poireau font très bien l'affaire."
+  ],
+  "faq": [
+    {
+      "question": "Peut-on utiliser des petits pois surgelés sans les décongeler ?",
+      "answer": "Oui, ajoute-les directement dans la sauteuse sans les décongeler et compte 5 à 8 minutes de cuisson à couvert."
+    },
+    {
+      "question": "Avec quoi servir ce plat ?",
+      "answer": "Il accompagne bien un poulet rôti, une saucisse ou du poisson. Pour un repas complet, ajoute un œuf poché ou du riz."
+    },
+    {
+      "question": "Comment éviter que les petits pois deviennent gris ?",
+      "answer": "Ne les cuis pas trop longtemps : ajoute-les en fin de cuisson et sers-les dès qu'ils sont tendres."
+    }
+  ],
+  "tools": ["sauteuse avec couvercle", "couteau d'office"],
+  "slug": "petits-pois-et-carottes-a-la-francaise-prets-en-30-min",
+  "datePublished": "2026-11-30"
+}
