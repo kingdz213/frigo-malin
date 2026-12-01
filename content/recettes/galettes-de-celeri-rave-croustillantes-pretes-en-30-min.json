@@ -1,0 +1,85 @@
+{
+  "title": "Galettes de céleri-rave croustillantes, prêtes en 30 min",
+  "seoTitle": "Que faire avec du céleri-rave ? Galettes en 30 min",
+  "metaDescription": "Un reste de céleri-rave au fond du bac à légumes ? Ces galettes dorées à la poêle se préparent en 10 minutes avec un œuf et un peu de fromage.",
+  "mainIngredients": [
+    "céleri-rave"
+  ],
+  "intro": "Il reste la moitié d'un céleri-rave et tu ne sais pas quoi en faire. Râpé, mélangé à un œuf et doré à la poêle, il devient des galettes croustillantes dehors et tendres dedans, qui accompagnent très bien un œuf au plat ou une salade.",
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "servings": 3,
+  "difficulty": "facile",
+  "ingredients": [
+    {
+      "quantity": "400 g",
+      "name": "céleri-rave épluché"
+    },
+    {
+      "quantity": "1",
+      "name": "pomme de terre moyenne"
+    },
+    {
+      "quantity": "2",
+      "name": "œufs"
+    },
+    {
+      "quantity": "3 c. à soupe",
+      "name": "farine"
+    },
+    {
+      "quantity": "50 g",
+      "name": "fromage râpé"
+    },
+    {
+      "quantity": "1",
+      "name": "petit oignon"
+    },
+    {
+      "quantity": "3 c. à soupe",
+      "name": "huile pour la cuisson"
+    },
+    {
+      "quantity": "1 pincée",
+      "name": "noix de muscade, sel, poivre"
+    }
+  ],
+  "steps": [
+    "Épluche le céleri-rave et la pomme de terre, puis râpe-les avec la grosse râpe. Émince finement l'oignon.",
+    "Sale légèrement les légumes râpés, laisse-les reposer 5 minutes, puis presse-les à pleines mains au-dessus de l'évier pour retirer un maximum d'eau.",
+    "Dans un saladier, mélange les légumes pressés avec les œufs, la farine, le fromage, l'oignon, la muscade et du poivre.",
+    "Chauffe 1 c. à soupe d'huile dans une grande poêle à feu moyen. Dépose des petits tas du mélange et aplatis-les à la cuillère en galettes d'environ 1 cm d'épaisseur.",
+    "Fais cuire 5 à 6 minutes de chaque côté, jusqu'à ce qu'elles soient bien dorées et cuites à cœur. Ajoute de l'huile entre les fournées.",
+    "Égoutte les galettes sur du papier absorbant et sers-les chaudes."
+  ],
+  "tips": [
+    "Bien presser les légumes est la clé : trop d'eau et les galettes se délitent à la cuisson.",
+    "Garde les galettes au chaud sur une grille dans un four à 100 °C pendant que tu cuis les suivantes.",
+    "Les fanes et les épluchures bien lavées peuvent finir dans un bouillon de légumes plutôt qu'à la poubelle."
+  ],
+  "variants": [
+    "Pas de pomme de terre : ajoute une carotte râpée ou une cuillère de farine en plus.",
+    "Pas de fromage râpé : remplace-le par 2 c. à soupe de yaourt nature ou de fromage frais.",
+    "Pour une version plus relevée, ajoute une cuillère de moutarde ou du persil haché dans la pâte."
+  ],
+  "faq": [
+    {
+      "question": "Peut-on les cuire au four ?",
+      "answer": "Oui : dépose-les sur une plaque huilée à 210 °C et compte 20 minutes en les retournant à mi-cuisson. Elles seront un peu moins croustillantes."
+    },
+    {
+      "question": "Combien de temps se conserve un céleri-rave entamé ?",
+      "answer": "Enveloppé dans un film ou une boîte fermée au frigo, un céleri-rave entamé se garde environ une semaine. Retire la partie qui noircit avant de l'utiliser."
+    },
+    {
+      "question": "Peut-on congeler les galettes ?",
+      "answer": "Oui, une fois cuites et refroidies. Réchauffe-les directement à la poêle ou au four, sans les décongeler."
+    }
+  ],
+  "tools": [
+    "poêle anti-adhésive",
+    "râpe à légumes"
+  ],
+  "slug": "galettes-de-celeri-rave-croustillantes-pretes-en-30-min",
+  "datePublished": "2026-12-01"
+}
