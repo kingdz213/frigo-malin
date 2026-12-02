@@ -1,0 +1,91 @@
+{
+  "title": "Pommes de terre à la lyonnaise, oignons fondants, prêtes en 40 min",
+  "seoTitle": "Que faire avec des pommes de terre et des oignons ?",
+  "metaDescription": "Il te reste des pommes de terre et des oignons ? Prépare des pommes de terre à la lyonnaise, dorées et fondantes, en 40 minutes avec une seule poêle.",
+  "mainIngredients": [
+    "pomme de terre",
+    "oignon"
+  ],
+  "intro": "Quelques pommes de terre et des oignons qui traînent dans le panier suffisent pour ce grand classique. Les pommes de terre dorent dans la poêle pendant que les oignons confisent doucement, et tu obtiens un accompagnement ou un plat du soir très économique.",
+  "prepMinutes": 10,
+  "cookMinutes": 30,
+  "servings": 3,
+  "difficulty": "facile",
+  "ingredients": [
+    {
+      "quantity": "600 g",
+      "name": "pommes de terre à chair ferme (charlotte, amandine), épluchées"
+    },
+    {
+      "quantity": "3",
+      "name": "oignons jaunes moyens"
+    },
+    {
+      "quantity": "30 g",
+      "name": "beurre"
+    },
+    {
+      "quantity": "2 c. à soupe",
+      "name": "huile de tournesol ou d'olive"
+    },
+    {
+      "quantity": "1 gousse",
+      "name": "ail"
+    },
+    {
+      "quantity": "1 c. à soupe",
+      "name": "persil frais ou surgelé haché"
+    },
+    {
+      "quantity": "1 c. à café",
+      "name": "vinaigre de vin ou jus de citron"
+    },
+    {
+      "quantity": "1 pincée",
+      "name": "sel, poivre"
+    }
+  ],
+  "steps": [
+    "Coupe les pommes de terre en rondelles de 4 à 5 mm d'épaisseur. Épluche les oignons et émince-les finement.",
+    "Mets les rondelles dans une casserole d'eau froide salée, porte à ébullition et laisse cuire 6 minutes : elles doivent rester fermes. Égoutte-les et laisse-les sécher 2 minutes.",
+    "Fais chauffer l'huile avec la moitié du beurre dans une grande poêle à feu moyen-vif. Étale les pommes de terre en couche aussi fine que possible et laisse-les dorer 8 minutes sans trop remuer, puis retourne-les et poursuis 5 minutes. Réserve dans un plat.",
+    "Dans la même poêle, ajoute le reste du beurre et les oignons avec une pincée de sel. Fais-les cuire à feu moyen 10 minutes en remuant souvent, jusqu'à ce qu'ils soient bien tendres et légèrement dorés.",
+    "Ajoute l'ail écrasé et remets les pommes de terre dans la poêle. Mélange et laisse chauffer ensemble 3 à 4 minutes à feu vif.",
+    "Hors du feu, arrose de vinaigre, poivre, goûte et rectifie le sel. Parsème de persil et sers aussitôt."
+  ],
+  "tips": [
+    "Précuire les rondelles à l'eau évite qu'elles restent dures au centre pendant que l'extérieur colore. Avec des pommes de terre déjà cuites au frigo, passe directement à la poêle.",
+    "Ajoute les oignons après les pommes de terre : s'ils cuisent trop fort ou trop longtemps en même temps, ils brûlent et deviennent amers.",
+    "Le trait de vinaigre en fin de cuisson réveille le goût des oignons et allège le plat.",
+    "Épluche les pommes de terre juste avant de les cuire, ou garde-les dans l'eau froide si tu dois attendre."
+  ],
+  "variants": [
+    "Ajoute des lardons ou des dés de jambon pour un plat complet, ou un reste de saucisse cuite coupée en rondelles.",
+    "Pas de persil : utilise de la ciboulette, du thym séché ou un peu de paprika.",
+    "Termine avec un œuf au plat bien cuit par personne pour transformer la poêlée en repas du soir."
+  ],
+  "faq": [
+    {
+      "question": "Peut-on utiliser des pommes de terre déjà cuites ?",
+      "answer": "Oui. Coupe-les en rondelles et fais-les dorer directement 8 à 10 minutes à la poêle, sans précuisson. Elles doivent avoir été conservées au frigo, dans une boîte fermée, depuis moins de 2 jours."
+    },
+    {
+      "question": "Comment éviter que les pommes de terre accrochent à la poêle ?",
+      "answer": "Sèche-les bien après l'égouttage, utilise une poêle bien chaude avec assez de matière grasse, et ne les remue pas avant qu'une croûte se forme."
+    },
+    {
+      "question": "Quelles pommes de terre choisir ?",
+      "answer": "Une variété à chair ferme comme la charlotte ou l'amandine garde sa forme à la cuisson. Les variétés farineuses comme la bintje s'effritent plus facilement."
+    },
+    {
+      "question": "Combien de temps se conserve le plat ?",
+      "answer": "Jusqu'à 2 jours au frigo dans une boîte fermée. Réchauffe-le à la poêle jusqu'à ce qu'il soit bien chaud à cœur."
+    }
+  ],
+  "tools": [
+    "grande poêle",
+    "casserole"
+  ],
+  "slug": "pommes-de-terre-a-la-lyonnaise-oignons-fondants-pretes-en-40-min",
+  "datePublished": "2026-12-02"
+}
