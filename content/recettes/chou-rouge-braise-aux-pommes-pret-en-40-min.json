@@ -1,0 +1,90 @@
+{
+  "title": "Chou rouge braisé aux pommes, prêt en 40 min",
+  "seoTitle": "Que faire avec du chou rouge ? Braisé aux pommes, 40 min",
+  "metaDescription": "Un quart de chou rouge qui traîne au frigo ? Braisé à la pomme, à l'oignon et au vinaigre, il devient un accompagnement fondant prêt en 40 minutes.",
+  "mainIngredients": [
+    "chou rouge"
+  ],
+  "intro": "Un demi-chou rouge entamé finit souvent oublié au fond du bac. Braisé doucement avec une pomme et un trait de vinaigre, il devient fondant, légèrement acidulé et garde sa belle couleur. Il accompagne saucisses, volaille ou pommes de terre.",
+  "prepMinutes": 10,
+  "cookMinutes": 30,
+  "servings": 4,
+  "difficulty": "facile",
+  "ingredients": [
+    {
+      "quantity": "500 g",
+      "name": "de chou rouge émincé"
+    },
+    {
+      "quantity": "1",
+      "name": "oignon"
+    },
+    {
+      "quantity": "2",
+      "name": "pommes"
+    },
+    {
+      "quantity": "30 g",
+      "name": "de beurre"
+    },
+    {
+      "quantity": "3 c. à soupe",
+      "name": "de vinaigre de cidre ou de vin rouge"
+    },
+    {
+      "quantity": "1 c. à soupe",
+      "name": "de cassonade ou de sucre"
+    },
+    {
+      "quantity": "10 cl",
+      "name": "d'eau"
+    },
+    {
+      "quantity": "1",
+      "name": "feuille de laurier"
+    },
+    {
+      "quantity": "1 pincée",
+      "name": "de sel et de poivre"
+    }
+  ],
+  "steps": [
+    "Retire les feuilles extérieures abîmées du chou, coupe-le en quatre, ôte le trognon dur et émince-le en lanières fines.",
+    "Épluche l'oignon et émince-le. Épluche les pommes, retire le cœur et coupe-les en petits cubes.",
+    "Fais fondre le beurre dans une grande casserole ou une cocotte à feu moyen. Ajoute l'oignon et fais-le suer 3 minutes sans le colorer.",
+    "Ajoute le chou, les pommes, le laurier, le sucre, le sel et le poivre. Mélange bien pendant 2 minutes.",
+    "Verse le vinaigre et l'eau, couvre et laisse mijoter à feu doux 25 minutes. Remue de temps en temps et ajoute un peu d'eau si le fond accroche.",
+    "Goûte, rectifie en sel ou en vinaigre, retire le laurier et sers chaud."
+  ],
+  "tips": [
+    "Le vinaigre est important : il garde au chou sa couleur rouge-violet au lieu de le faire virer au bleu.",
+    "Garde le trognon et les feuilles propres pour un bouillon de légumes.",
+    "Le chou braisé est encore meilleur réchauffé le lendemain, les saveurs ont eu le temps de se mélanger.",
+    "Conserve-le 3 jours au frigo dans une boîte fermée."
+  ],
+  "variants": [
+    "Pas de pomme : une poire mûre ou une cuillère de confiture de fruits rouges apporte le côté sucré.",
+    "Version relevée : ajoute une pincée de cannelle ou 2 clous de girofle pendant la cuisson.",
+    "Pas de beurre : de l'huile d'olive ou de la graisse de canard fonctionnent très bien."
+  ],
+  "faq": [
+    {
+      "question": "Peut-on manger le chou rouge cru ?",
+      "answer": "Oui, émincé très fin en salade avec une vinaigrette et un peu de sel, laissé 15 minutes pour s'attendrir."
+    },
+    {
+      "question": "Pourquoi mon chou rouge devient-il bleu à la cuisson ?",
+      "answer": "Sa couleur change selon l'acidité. Un peu de vinaigre ou de jus de citron lui garde sa teinte rouge."
+    },
+    {
+      "question": "Peut-on congeler le chou rouge braisé ?",
+      "answer": "Oui, refroidi, dans une boîte hermétique jusqu'à 3 mois. Décongèle-le au frigo et réchauffe-le à la casserole."
+    }
+  ],
+  "tools": [
+    "grande casserole ou cocotte",
+    "couteau bien aiguisé"
+  ],
+  "slug": "chou-rouge-braise-aux-pommes-pret-en-40-min",
+  "datePublished": "2026-12-03"
+}
