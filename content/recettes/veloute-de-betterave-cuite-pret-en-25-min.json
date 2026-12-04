@@ -1,0 +1,91 @@
+{
+  "title": "Velouté de betterave cuite, prêt en 25 min",
+  "seoTitle": "Que faire avec une betterave cuite ? Velouté en 25 min",
+  "metaDescription": "Une betterave cuite oubliée au frigo ? Mixée avec une pomme de terre et un peu de crème, elle devient un velouté rose et onctueux en 25 minutes.",
+  "mainIngredients": [
+    "betterave cuite"
+  ],
+  "intro": "Tu as acheté des betteraves cuites sous vide et il en reste deux au frigo ? Ce velouté se prépare en 25 minutes avec ce que tu as déjà. Il est onctueux, d'une belle couleur et se réchauffe très bien le lendemain.",
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "servings": 3,
+  "difficulty": "facile",
+  "ingredients": [
+    {
+      "quantity": "400 g",
+      "name": "de betteraves cuites"
+    },
+    {
+      "quantity": "1",
+      "name": "pomme de terre moyenne (environ 150 g)"
+    },
+    {
+      "quantity": "1",
+      "name": "oignon"
+    },
+    {
+      "quantity": "1 gousse",
+      "name": "d'ail"
+    },
+    {
+      "quantity": "1 c. à soupe",
+      "name": "de beurre ou d'huile"
+    },
+    {
+      "quantity": "600 ml",
+      "name": "d'eau chaude avec 1 cube de bouillon de légumes"
+    },
+    {
+      "quantity": "3 c. à soupe",
+      "name": "de crème fraîche ou de yaourt nature"
+    },
+    {
+      "quantity": "1 c. à café",
+      "name": "de vinaigre ou de jus de citron"
+    },
+    {
+      "quantity": "1 pincée",
+      "name": "de sel et de poivre"
+    }
+  ],
+  "steps": [
+    "Épluche l'oignon et l'ail, puis émince-les finement. Épluche la pomme de terre et coupe-la en petits dés de 1 cm.",
+    "Fais fondre le beurre dans une casserole à feu moyen. Ajoute l'oignon et fais-le suer 3 minutes sans le colorer, puis ajoute l'ail 30 secondes.",
+    "Ajoute les dés de pomme de terre et le bouillon chaud. Porte à frémissement et laisse cuire 10 minutes, jusqu'à ce que la pomme de terre soit tendre.",
+    "Coupe les betteraves cuites en morceaux et ajoute-les dans la casserole. Laisse chauffer 2 minutes.",
+    "Mixe le tout jusqu'à obtenir une texture bien lisse. Si le velouté est trop épais, ajoute un peu d'eau chaude.",
+    "Ajoute le vinaigre, le sel et le poivre, goûte et rectifie l'assaisonnement.",
+    "Sers dans des bols avec une cuillère de crème fraîche au centre et un tour de moulin à poivre."
+  ],
+  "tips": [
+    "Porte des gants ou un vieux torchon pour couper les betteraves : le jus tache les doigts et les planches en bois.",
+    "Le vinaigre ou le citron réveille le goût un peu terreux de la betterave : ajoute-le en fin de cuisson, goutte par goutte.",
+    "Utilise les feuilles de betterave, si tu en as, comme des épinards : fais-les tomber 2 minutes avec l'oignon.",
+    "Une fois ouverte, une betterave cuite se garde 3 jours au frigo dans une boîte fermée : cuisine-la vite."
+  ],
+  "variants": [
+    "Pas de pomme de terre : une petite carotte ou une poignée de riz cuit épaissit aussi le velouté.",
+    "Version froide : laisse refroidir, ajoute du yaourt et sers bien frais avec de la menthe.",
+    "Version relevée : ajoute une demi-cuillère à café de cumin ou un peu de raifort avec le vinaigre."
+  ],
+  "faq": [
+    {
+      "question": "Peut-on utiliser des betteraves crues ?",
+      "answer": "Oui, mais elles demandent environ 30 minutes de cuisson dans le bouillon avant de mixer. Avec des betteraves déjà cuites, le velouté est prêt en 25 minutes."
+    },
+    {
+      "question": "Combien de temps se conserve le velouté ?",
+      "answer": "3 jours au frigo dans une boîte fermée. Réchauffe-le jusqu'à ce qu'il soit bien chaud, sans le faire bouillir trop fort."
+    },
+    {
+      "question": "Peut-on le congeler ?",
+      "answer": "Oui, sans la crème, jusqu'à 3 mois. Décongèle-le au frigo, réchauffe-le et ajoute la crème au moment de servir."
+    }
+  ],
+  "tools": [
+    "casserole",
+    "mixeur plongeant"
+  ],
+  "slug": "veloute-de-betterave-cuite-pret-en-25-min",
+  "datePublished": "2026-12-04"
+}
