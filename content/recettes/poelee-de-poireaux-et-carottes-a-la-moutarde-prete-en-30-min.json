@@ -1,0 +1,92 @@
+{
+  "title": "Poêlée de poireaux et carottes à la moutarde, prête en 30 min",
+  "seoTitle": "Que faire avec poireau et carotte ? Poêlée en 30 min",
+  "metaDescription": "Un poireau et des carottes à finir ? Cette poêlée fondante à la moutarde et à la crème se prépare en 30 minutes, sans courses.",
+  "mainIngredients": [
+    "poireau",
+    "carotte"
+  ],
+  "intro": "Il reste un poireau et quelques carottes au fond du bac à légumes ? Voilà un accompagnement fondant, relevé à la moutarde, qui se fait dans une seule poêle. Il va aussi bien avec un œuf au plat qu'avec un reste de viande ou de riz.",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 3,
+  "difficulty": "facile",
+  "ingredients": [
+    {
+      "quantity": "2",
+      "name": "poireaux moyens (environ 300 g)"
+    },
+    {
+      "quantity": "3",
+      "name": "carottes (environ 300 g)"
+    },
+    {
+      "quantity": "1",
+      "name": "oignon"
+    },
+    {
+      "quantity": "20 g",
+      "name": "beurre"
+    },
+    {
+      "quantity": "1 c. à soupe",
+      "name": "huile"
+    },
+    {
+      "quantity": "1 c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "quantity": "10 cl",
+      "name": "eau ou bouillon de légumes"
+    },
+    {
+      "quantity": "4 c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "quantity": "1",
+      "name": "pincée de sel et poivre"
+    }
+  ],
+  "steps": [
+    "Coupe la base et le haut vert foncé des poireaux, fends-les en deux dans la longueur et rince-les bien sous l'eau froide, puis coupe-les en tronçons de 1 cm.",
+    "Épluche les carottes et coupe-les en fines rondelles de 3 mm. Émince l'oignon.",
+    "Chauffe l'huile et le beurre dans une grande poêle à feu moyen. Ajoute l'oignon et les carottes, sale légèrement et fais-les revenir 6 minutes en remuant de temps en temps.",
+    "Ajoute les poireaux et poursuis la cuisson 4 minutes, jusqu'à ce qu'ils deviennent translucides.",
+    "Verse l'eau ou le bouillon, couvre et laisse mijoter 8 minutes à feu doux, jusqu'à ce que les carottes soient tendres sous la pointe d'un couteau.",
+    "Retire le couvercle. Mélange la moutarde et la crème fraîche, verse le tout dans la poêle et laisse épaissir 2 minutes en remuant.",
+    "Goûte, rectifie le sel, poivre généreusement et sers aussitôt."
+  ],
+  "tips": [
+    "Garde le vert clair des poireaux : bien rincé, il est tendre et donne du goût au plat.",
+    "Des carottes un peu molles ou ridées conviennent très bien, il suffit de les éplucher et de retirer les parties abîmées.",
+    "Coupe les carottes finement pour qu'elles cuisent en même temps que les poireaux.",
+    "Les restes se gardent 3 jours au frigo dans une boîte fermée, à réchauffer à feu doux avec un filet d'eau."
+  ],
+  "variants": [
+    "Pas de crème fraîche : remplace-la par un peu de lait et une noisette de beurre, ou par du fromage frais.",
+    "Pas de moutarde : ajoute un trait de jus de citron et une pincée de paprika.",
+    "Pour un plat complet, ajoute des dés de jambon ou un reste de poulet cuit à la dernière étape."
+  ],
+  "faq": [
+    {
+      "question": "Faut-il bien laver les poireaux ?",
+      "answer": "Oui, la terre se glisse entre les feuilles. Fends-les dans la longueur et rince-les en écartant les couches sous l'eau froide."
+    },
+    {
+      "question": "Peut-on préparer cette poêlée à l'avance ?",
+      "answer": "Oui, elle se réchauffe très bien. Ajoute simplement un peu d'eau en la réchauffant à feu doux, et consomme-la sous 3 jours."
+    },
+    {
+      "question": "Que servir avec cette poêlée ?",
+      "answer": "Elle accompagne bien du riz, des pommes de terre, des œufs ou un reste de viande. Seule, elle fait un repas léger avec du pain."
+    }
+  ],
+  "tools": [
+    "grande poêle avec couvercle",
+    "couteau d'office"
+  ],
+  "slug": "poelee-de-poireaux-et-carottes-a-la-moutarde-prete-en-30-min",
+  "datePublished": "2026-12-05"
+}
